@@ -1,6 +1,6 @@
 {
   "project": "FPL Rival",
-  "updated": "2026-11-10",
+  "updated": "2026-11-11",
   "lessons": [
     {
       "id": "W1D1",
@@ -40,7 +40,7 @@
       "day": 5,
       "title": "Comparisons and Boolean logic",
       "status": "done",
-      "completed": "2026-11-09"
+      "completed": "2026-11-11"
     },
     {
       "id": "W1D6",
@@ -48,7 +48,7 @@
       "day": 6,
       "title": "Review + Player Analyzer v1",
       "status": "done",
-      "completed": "2026-11-09"
+      "completed": "2026-11-11"
     },
     {
       "id": "W2D1",
@@ -56,7 +56,7 @@
       "day": 1,
       "title": "Conditional statements",
       "status": "done",
-      "completed": "2026-11-09"
+      "completed": "2026-11-11"
     },
     {
       "id": "W2D2",
@@ -64,7 +64,7 @@
       "day": 2,
       "title": "Lists",
       "status": "done",
-      "completed": "2026-11-10"
+      "completed": "2026-11-11"
     },
     {
       "id": "W2D3",
@@ -73,19 +73,22 @@
       "title": "Loops and accumulators",
       "status": "done",
       "completed": "2026-11-11"
+    },
+    {
+      "id": "W2D4",
       "week": 2,
       "day": 4,
       "title": "Dictionaries",
-      "status": "todo",
-      "completed": ""
+      "status": "done",
+      "completed": "2026-11-11"
     },
     {
       "id": "W2D5",
       "week": 2,
       "day": 5,
       "title": "Functions",
-      "status": "todo",
-      "completed": ""
+      "status": "done",
+      "completed": "2026-11-11"
     },
     {
       "id": "W2D6",

@@ -383,3 +383,64 @@ bundling all player data into one object.
 **Still confusing:** Nothing reported.
 **Next task:** Week 2, Day 4 — Dictionaries: player as a single bundle.
 **Status:** ✅ Day 9 complete (9/48 sessions).
+
+---
+
+## 2026-11-11 — Week 2, Day 4 (completed)
+
+**Topic:** Dictionaries — keys, values, nesting, `.get()`.
+**Learned:**
+- A dictionary maps a key to a value: `{"name": "Salah", "points": 89}`.
+- Read with `d["key"]` (crashes if absent) or `d.get("key", default)` (safe).
+- Add or update a key with `d["key"] = value` — same syntax for both.
+- `"key" in d` checks whether a key exists (returns Boolean).
+- A list of dicts keeps all player data bundled — nothing can drift out of sync.
+- A lookup dict (`{p["name"]: p for p in squad}`) lets you find any player
+  by name in one step instead of looping through all 15.
+
+**Practised:**
+- 4/4 prediction questions correct (up from 1/4 yesterday).
+- All errors were on `range` yesterday; today's dict concept clicked cleanly.
+
+**Implementation:** `week-02/day04_dicts.py`
+- Single player dict: create, read, `.get()`, update, add key.
+- 15-player squad as a list of dicts — replaces yesterday's three parallel lists.
+- Accumulator over list of dicts using `p["points"]`.
+- Interactive name lookup: tested with `Salah` (found) and a missing name (not-found, no crash).
+
+**Errors:** None at runtime.
+**Still confusing:** Nothing reported.
+**Next task:** Week 2, Day 5 — Functions: wrap repeated logic into reusable blocks.
+**Status:** ✅ Day 10 complete (10/48 sessions).
+
+---
+
+## 2026-11-11 — Week 2, Day 5 (completed)
+
+**Topic:** Functions — `def`, parameters, `return`, scope, docstrings.
+**Learned:**
+- `def name(param):` defines a function; calling `name(arg)` runs it.
+- `return` sends a value back to the caller; without it the function returns `None`.
+- Variables created inside a function are local — they don't exist outside it (scope).
+- A docstring (triple-quoted string after `def`) documents what the function does.
+- Functions can call other functions — build complex logic from simple pieces.
+- Define once, call many times — change the formula in one place and everywhere updates.
+
+**Practised:**
+- 3/4 prediction questions correct.
+- P2: wrote `$` instead of `£` — read code symbols carefully.
+- P3: thought the wrong parameter was passed; actual bug was missing `return`.
+  `None` is printed when a function has no `return`.
+
+**Implementation:** `week-02/day05_functions.py`
+- `points_per_million(player)` — points / price for one player dict.
+- `value_rating(player)` — practice label; calls `points_per_million` internally.
+- `squad_total(players)` — accumulator over a list of dicts.
+- `squad_average(players)` — calls `squad_total`, divides by count.
+- `best_value(players)` — finds top-value player using `points_per_million` for comparison.
+- Full squad table printed; total, average, and best-value player reported.
+
+**Errors:** None at runtime.
+**Still confusing:** Nothing reported.
+**Next task:** Week 2, Day 6 — Review + Squad Summary v1.
+**Status:** ✅ Day 11 complete (11/48 sessions).

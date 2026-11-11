@@ -1,6 +1,6 @@
 {
   "project": "FPL Rival",
-  "updated": "2026-11-11",
+  "updated": "2026-11-12",
   "lessons": [
     {
       "id": "W1D1",
@@ -95,8 +95,8 @@
       "week": 2,
       "day": 6,
       "title": "Review + Squad Summary v1",
-      "status": "todo",
-      "completed": ""
+      "status": "done",
+      "completed": "2026-11-12"
     },
     {
       "id": "W3D1",

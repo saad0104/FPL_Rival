@@ -444,3 +444,37 @@ bundling all player data into one object.
 **Still confusing:** Nothing reported.
 **Next task:** Week 2, Day 6 — Review + Squad Summary v1.
 **Status:** ✅ Day 11 complete (11/48 sessions).
+
+---
+
+## 2026-11-12 — Week 2, Day 6 (completed) — Week 2 finished
+
+**Topic:** Week 2 review + Squad Summary v1 mini-project.
+**Quiz:** 5 of 6 answered, 5 correct.
+- Q1 ✅ first true branch wins (`average`).
+- Q2 ✅ `Haaland`, `3`, slice `['Raya', 'Palmer']`.
+- Q3 ✅ `8`; fix by initialising the accumulator before the loop.
+- Q4 ⏭ skipped — safe read is `player.get("goals", 0)`.
+- Q5 ✅ `.get` returns the default; `["goals"]` raises `KeyError`.
+- Q6 ◑ partial — a function with no `return` returns `None`; scope is where a
+  name is visible (function variables are local).
+
+**Learned/revised:**
+- A list of dicts keeps each player's data bundled; no parallel lists.
+- Functions can call each other (`value_rating` → `points_per_million`,
+  `squad_average` → `squad_total`).
+- Dict counting pattern: `counts[pos] = counts.get(pos, 0) + 1`.
+- `.get(key, default)` makes dict reads safe.
+
+**Implementation:** `week-02/squad_summary.py`
+- 15-player list of dicts.
+- Functions: `points_per_million`, `value_rating`, `squad_total`,
+  `squad_average`, `best_value`, `position_counts`.
+- Formatted table + totals + best value + position counts + disclaimer.
+- Verified: total 875, average 58.3, best value De Cuyper (15.31 pts/£m),
+  counts GK 2 / DEF 5 / MID 5 / FWD 3.
+
+**Errors:** None at runtime. Quiz: Q4 skipped and Q6 partly explained.
+**Still confusing:** Re-check `.get` defaults and the meaning of `return None`.
+**Next task:** Week 3, Day 1 — files and CSV: load the squad from a file.
+**Status:** ✅ Day 12 complete (12/48 sessions). Week 2 complete.

@@ -478,3 +478,43 @@ bundling all player data into one object.
 **Still confusing:** Re-check `.get` defaults and the meaning of `return None`.
 **Next task:** Week 3, Day 1 — files and CSV: load the squad from a file.
 **Status:** ✅ Day 12 complete (12/48 sessions). Week 2 complete.
+
+---
+
+## 2026-11-14 — Week 3, Day 1 (completed)
+
+**Topic:** Files and CSV — `pathlib`, `with open`, `csv.DictReader`.
+**Learned:**
+- `Path(__file__).resolve().parent.parent` builds a path relative to the
+  script, not the terminal's working directory.
+- `with open(..., encoding="utf-8") as file:` closes the file automatically,
+  even on error.
+- Modes: `"r"` read, `"w"` overwrite/create, `"a"` append.
+- `csv.DictReader` yields one dictionary per row, keyed by the header.
+- Every CSV value is a string, so `int()` / `float()` conversion is required
+  before arithmetic.
+- Adding a row to the CSV is enough to add a player; no code change needed.
+
+**Practised:**
+- A (context manager) was initially unknown; explained that `with` guarantees
+  `close()`.
+- B and C correct: strings must be converted; `row` is a dict keyed by header.
+- D partially correct: `"w"` overwrites; `"a"` appends.
+- Added `Gvardiol,DEF,58,6.0` to `data/sample/squad.csv`.
+- Added `print(f"Average: {total / len(players):.1f}")` to the script.
+
+**Output:**
+```
+Loaded 16 players
+...
+Total points: 933
+Average: 58.3
+```
+
+**Verification:** 875 + 58 = 933; 933 / 16 = 58.3; the new CSV row appeared in
+the table automatically.
+
+**Errors:** None at runtime.
+**Still confusing:** Nothing reported after the context-manager explanation.
+**Next task:** Week 3, Day 2 — JSON and nested data.
+**Status:** ✅ Day 13 complete (13/48 sessions).

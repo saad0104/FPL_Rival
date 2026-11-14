@@ -1,6 +1,6 @@
 {
   "project": "FPL Rival",
-  "updated": "2026-11-12",
+  "updated": "2026-11-14",
   "lessons": [
     {
       "id": "W1D1",
@@ -103,8 +103,8 @@
       "week": 3,
       "day": 1,
       "title": "Files and CSV",
-      "status": "todo",
-      "completed": ""
+      "status": "done",
+      "completed": "2026-11-14"
     },
     {
       "id": "W3D2",

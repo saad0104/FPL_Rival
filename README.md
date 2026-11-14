@@ -4,8 +4,8 @@ A Fantasy Premier League mini-league intelligence project, built as a learning
 project: understand your own squad, compare it with rivals, and make
 better-informed gameweek decisions.
 
-**Status:** Week 2 complete (12/48 sessions). Week 3 next: files, JSON, errors,
-HTTP. See [PLAN.md](PLAN.md) and [LEARNING_LOG.md](LEARNING_LOG.md).
+**Status:** Week 3 in progress (13/48 sessions): files, JSON, errors, HTTP.
+See [PLAN.md](PLAN.md) and [LEARNING_LOG.md](LEARNING_LOG.md).
 
 ## Environment
 

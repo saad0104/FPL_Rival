@@ -1,0 +1,76 @@
+{
+  "events": [
+    { "id": 1, "name": "Gameweek 1", "finished": true },
+    { "id": 2, "name": "Gameweek 2", "finished": true },
+    { "id": 10, "name": "Gameweek 10", "finished": false }
+  ],
+  "teams": [
+    { "id": 1, "name": "Arsenal", "short_name": "ARS" },
+    { "id": 2, "name": "Liverpool", "short_name": "LIV" },
+    { "id": 3, "name": "Man City", "short_name": "MCI" },
+    { "id": 4, "name": "Chelsea", "short_name": "CHE" },
+    { "id": 5, "name": "Brighton", "short_name": "BHA" }
+  ],
+  "element_types": [
+    { "id": 1, "singular_name": "Goalkeeper", "singular_name_short": "GKP" },
+    { "id": 2, "singular_name": "Defender", "singular_name_short": "DEF" },
+    { "id": 3, "singular_name": "Midfielder", "singular_name_short": "MID" },
+    { "id": 4, "singular_name": "Forward", "singular_name_short": "FWD" }
+  ],
+  "elements": [
+    {
+      "id": 1,
+      "web_name": "Raya",
+      "team": 1,
+      "element_type": 1,
+      "now_cost": 55,
+      "total_points": 42,
+      "status": "a"
+    },
+    {
+      "id": 2,
+      "web_name": "De Cuyper",
+      "team": 5,
+      "element_type": 2,
+      "now_cost": 49,
+      "total_points": 75,
+      "status": "a"
+    },
+    {
+      "id": 3,
+      "web_name": "Palmer",
+      "team": 4,
+      "element_type": 3,
+      "now_cost": 98,
+      "total_points": 47,
+      "status": "a"
+    },
+    {
+      "id": 4,
+      "web_name": "Salah",
+      "team": 2,
+      "element_type": 3,
+      "now_cost": 131,
+      "total_points": 89,
+      "status": "a"
+    },
+    {
+      "id": 5,
+      "web_name": "Haaland",
+      "team": 3,
+      "element_type": 4,
+      "now_cost": 150,
+      "total_points": 88,
+      "status": "d"
+    },
+    {
+      "id": 6,
+      "web_name": "Saka",
+      "team": 1,
+      "element_type": 3,
+      "now_cost": 95,
+      "total_points": 62,
+      "status": "a"
+    }
+  ]
+}

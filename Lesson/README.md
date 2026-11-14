@@ -18,6 +18,7 @@ practice answers, implementation, key takeaways, and common errors.
 | Week 2, Day 5 | Functions | [day11_functions.md](day11_functions.md) |
 | Week 2, Day 6 | Review + Squad Summary v1 | [day12_squad_summary.md](day12_squad_summary.md) |
 | Week 3, Day 1 | Files and CSV | [day13_files_csv.md](day13_files_csv.md) |
+| Week 3, Day 2 | JSON and nested data | [day14_json.md](day14_json.md) |
 
 New notes are added on the day the lesson is taught. Progress and reflection
 stay in [../LEARNING_LOG.md](../LEARNING_LOG.md); the curriculum stays in

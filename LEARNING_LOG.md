@@ -518,3 +518,49 @@ the table automatically.
 **Still confusing:** Nothing reported after the context-manager explanation.
 **Next task:** Week 3, Day 2 — JSON and nested data.
 **Status:** ✅ Day 13 complete (13/48 sessions).
+
+---
+
+## 2026-11-14 — Week 3, Day 2 (completed)
+
+**Topic:** JSON and nested data — `json.load` / `json.dump`, ID lookup joins.
+**Learned:**
+- JSON is text; after loading it is ordinary Python `dict` / `list` / `str` /
+  `int` / `float` / `bool` / `None`. There is no "JSON type" in Python.
+- Nested access is one bracket per level: `data["teams"][0]["name"]`.
+  Dicts use keys, lists use position numbers.
+- FPL elements store team and position as IDs; a `{id: name}` lookup dict joins
+  them to readable names.
+- `json.dump(summary, file, indent=2)` writes a readable cache; `indent`
+  changes formatting, not data.
+- `now_cost` is in tenths of a million: `55` → £5.5m.
+- `"status": "a"` = available, `"d"` = doubtful; filter with a loop + `if`.
+
+**Practised:**
+- A: said "json / json array" — corrected to `dict` / `list`.
+- B, C, D, E correct: ID vs name, `teams[2]` → MCI, unfinished GW → `False`,
+  `55 / 10` → 5.5.
+- F: wrong syntax (`data["elements"]["status":"a"]`); correct form is a loop with
+  `if p["status"] == "a":`.
+- Added `row["ppm"]` (points ÷ price), a `VALUE` table column, and a best-value
+  search using the Week 2 seed-and-scan pattern.
+
+**Output:**
+```
+Total points: 403
+Average: 67.17
+Best value: De Cuyper (15.31 pts/£m)
+Saved 6 players to data/cache/player_summary.json
+```
+
+**Verification:** 403 / 6 = 67.17; De Cuyper 75 / 4.9 = 15.31 (highest);
+Palmer 4.80 (lowest); `ppm` appears in the cached JSON.
+
+**Errors:** One syntax error in the practice answer (F) and one review bug —
+the price/points columns printed twice because the old f-string fragment was
+left in. Duplicate removed; output re-checked.
+**Still confusing:** Nothing outstanding; the JSON → dict/list distinction
+needed reinforcing.
+**Next task:** Week 3, Day 3 — tracebacks, `try` / `except`, and a loader that
+skips bad records.
+**Status:** ✅ Day 14 complete (14/48 sessions).

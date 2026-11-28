@@ -564,3 +564,49 @@ needed reinforcing.
 **Next task:** Week 3, Day 3 — tracebacks, `try` / `except`, and a loader that
 skips bad records.
 **Status:** ✅ Day 14 complete (14/48 sessions).
+
+---
+
+## 2026-11-29 — Week 3, Day 3 (completed)
+
+**Topic:** Tracebacks, `try` / `except`, validation, skipping bad records.
+**Learned:**
+- Read a traceback bottom-up: exception type/message, deepest frame, callers.
+- `KeyError` on a dict, `IndexError` on a list; `int("7.5")` raises but
+  `int(7.5)` gives `7` and `float("7.5")` gives `7.5`.
+- Name specific exceptions; bare `except: pass` hides bugs and records nothing.
+- `try` inside the loop loses one record; `try` around the loop loses the run.
+- `.get()` inside an error handler prevents a second failure.
+- `JSONDecodeError` (a `ValueError` subclass) must be caught at document level.
+- EAFP (`try`) vs LBYL (`exists()`) for missing files.
+
+**Practised:**
+- A: right that it wasn't `IndexError`, wrong cause — `teams[0]` exists;
+  failure is the missing key → `KeyError`.
+- B: 1/3 (`int("7.5")` is the only failure).
+- C: partial — needed the concrete dangers of `except: pass`.
+- D: wrong — the last line gives the type, deepest frame gives the location.
+- E: correct — `TypeError`, fixed by converting before dividing.
+- F: incomplete — needed the race/permissions case for `try` over `exists()`.
+- Filled four TODOs in the scaffold to complete `load_players(path)`.
+
+**Output:**
+```
+Loaded 6 players, skipped 3
+  SKIPPED Ghost: 99
+  SKIPPED Broken Price: invalid literal for int() with base 10: 'sixty'
+  SKIPPED No Points: 'total_points'
+
+File is not valid JSON: Expecting value: line 1 column 12 (char 11)
+```
+
+**Verification:** 9 input records = 6 loaded + 3 skipped; valid rows match
+Day 2; script exits without an uncaught traceback.
+**Errors:** Practice-answer precision was weak (2/6 solid), especially
+traceback structure; the implementation itself worked first time. Stale
+"scaffold/TODO" comment and a blank whitespace line were cleaned up.
+**Still confusing:** Reading multi-frame tracebacks when the error is inside
+a called function; revisit briefly in Day 4.
+**Next task:** Week 3, Day 4 — modules, imports, `__main__`, and splitting the
+loader into `fpl_io.py` plus a CLI script.
+**Status:** ✅ Day 15 complete (15/48 sessions).
